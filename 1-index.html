@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aqari ERP | سيستم إدارة الشركات العقارية</title>
+<meta name="description" content="سيستم واحد للشركات العقارية: المبيعات والحجز والأقساط والعمولات والتقارير من أول بيعة لآخر قسط. شوف الفيديوهات.">
+<meta property="og:title" content="Aqari ERP | سيستم إدارة الشركات العقارية">
+<meta property="og:description" content="من أول بيعة لآخر قسط، سيستم واحد. شوف السيستم شغال في فيديوهات قصيرة.">
+<meta property="og:image" content="promo.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Cairo;src:url(Cairo.ttf);font-weight:200 900;font-display:swap}
+:root{--bg:#e8e5df;--panel:#f1efe9;--card:#faf9f6;--line:#d3cfc6;--ink:#253038;--muted:#5b656d;--primary:#3d5a78;--blue:#1e40af;--green:#3f7a55;--red:#f43f5e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:rgba(232,229,223,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;letter-spacing:.3px}
+.brand img{width:36px;height:36px}
+.links{display:flex;gap:26px;font-weight:600;font-size:15px;color:var(--muted)}
+.links a:hover{color:var(--primary)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 26px;border-radius:14px;font-weight:800;font-size:16px;border:2px solid var(--primary);transition:.2s;cursor:pointer}
+.btn.fill{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(61,90,120,.28)}
+.btn.fill:hover{transform:translateY(-2px)}
+.btn.line{background:transparent;color:var(--primary)}
+.btn.line:hover{background:var(--primary);color:#fff}
+.hero{padding:64px 0 72px;background:radial-gradient(900px 400px at 85% 0,#f6f4ee,transparent)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:700;font-size:14px;color:var(--primary);margin-bottom:20px}
+h1{font-size:50px;line-height:1.3;font-weight:900;margin-bottom:18px}
+h1 em{font-style:normal;color:var(--blue)}
+.lead{font-size:19px;color:var(--muted);max-width:560px;margin-bottom:30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.ticks{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-weight:600;font-size:15px}
+.ticks span::before{content:"✓";color:var(--green);font-weight:900;margin-left:8px}
+.vframe{position:relative;background:#1f2a34;border-radius:34px;padding:10px;box-shadow:0 30px 60px rgba(37,48,56,.25);max-width:340px;margin:0 auto}
+.vframe video{display:block;width:100%;aspect-ratio:9/16;border-radius:26px;background:#10171d;object-fit:cover}
+section{padding:76px 0}
+.sec-h{text-align:center;max-width:720px;margin:0 auto 48px}
+.sec-h h2{font-size:36px;font-weight:900;line-height:1.4;margin-bottom:10px}
+.sec-h p{color:var(--muted);font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(37,48,56,.1)}
+.ic{width:52px;height:52px;border-radius:15px;background:var(--primary);color:#fff;display:grid;place-items:center;font-size:24px;margin-bottom:16px}
+.card h3{font-size:21px;font-weight:800;margin-bottom:6px}
+.card p{color:var(--muted);font-size:16px}
+.vids{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.vitem{text-align:center}
+.vitem .vframe{max-width:300px;margin-bottom:20px}
+.vitem h3{font-size:22px;font-weight:800;margin-bottom:4px}
+.vitem p{color:var(--muted);font-size:16px;max-width:320px;margin:0 auto}
+.badge{display:inline-block;font-size:13px;font-weight:800;border-radius:999px;padding:3px 12px;margin-bottom:8px;background:#dfe6ee;color:var(--primary)}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:900px;margin:0 auto}
+.col{border-radius:24px;padding:30px;border:2px solid}
+.col.b{background:#fdf0f2;border-color:#f6b8c3}
+.col.a{background:#eef6f0;border-color:#a9cfb7}
+.col h3{font-size:24px;font-weight:900;margin-bottom:14px}
+.col.b h3{color:var(--red)}.col.a h3{color:var(--green)}
+.col li{list-style:none;padding:9px 0;border-bottom:1px dashed rgba(0,0,0,.12);font-weight:600}
+.col li:last-child{border:0}
+.col.b li::before{content:"✕";color:var(--red);margin-left:10px;font-weight:900}
+.col.a li::before{content:"✓";color:var(--green);margin-left:10px;font-weight:900}
+.final{background:var(--primary);color:#fff;text-align:center;border-radius:32px;padding:60px 28px;margin:0 auto}
+.final h2{font-size:38px;font-weight:900;margin-bottom:10px}
+.final p{opacity:.9;font-size:19px;margin-bottom:28px}
+.final .btn{border-color:#fff}
+.final .btn.fill{background:#fff;color:var(--primary);box-shadow:none}
+.final .btn.line{color:#fff}
+.final .btn.line:hover{background:#fff;color:var(--primary)}
+.num{direction:ltr;unicode-bidi:isolate;font-weight:800}
+footer{padding:36px 0;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:28px}
+@media(max-width:900px){
+ .links{display:none}
+ .hero{padding:36px 0 48px}
+ .hero .wrap{grid-template-columns:1fr;gap:36px}
+ h1{font-size:34px}.lead{font-size:17px}
+ .grid,.vgrid{grid-template-columns:1fr}
+ .cmp{grid-template-columns:1fr}
+ .sec-h h2{font-size:28px}
+ section{padding:52px 0}
+ .final h2{font-size:28px}
+ .nav .btn{padding:9px 16px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="brand" href="#top"><img src="favicon.svg" alt="">Aqari ERP</a>
+ <nav class="links"><a href="#features">المميزات</a><a href="#videos">الفيديوهات</a><a href="#compare">قبل وبعد</a><a href="#contact">تواصل</a></nav>
+ <a class="btn fill" href="https://wa.me/201121148954" target="_blank" rel="noopener">كلمنا واتساب</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+ <div>
+  <span class="tag">سيستم للشركات العقارية</span>
+  <h1>من أول بيعة لآخر قسط، <em>سيستم واحد</em></h1>
+  <p class="lead">Aqari ERP بيجمع المبيعات والحجز والأقساط والعمولات والتقارير في مكان واحد، وحالة كل وحدة بتتحدث في نفس اللحظة.</p>
+  <div class="cta">
+   <a class="btn fill" href="#videos">شوف السيستم شغال</a>
+   <a class="btn line" href="https://wa.me/201121148954" target="_blank" rel="noopener">كلمنا، واحنا نوريك</a>
+  </div>
+  <div class="ticks"><span>شغال على الموبايل</span><span>حالة الوحدة لحظية</span><span>معمول مخصوص للعقارات</span></div>
+ </div>
+ <div class="vframe"><video controls playsinline preload="metadata" poster="promo.jpg" src="promo.mp4"></video></div>
+</div></div>
+
+<section id="features"><div class="wrap">
+ <div class="sec-h"><h2>كل اللي شركتك العقارية محتاجاه</h2><p>مميزات موجودة فعلاً في السيستم، من الوحدة للعميل للتحصيل.</p></div>
+ <div class="grid">
+  <div class="card"><div class="ic">◉</div><h3>حالة الوحدات لحظياً</h3><p>متاحة ولا محجوزة ولا مباعة، قدام الفريق كله في نفس اللحظة.</p></div>
+  <div class="card"><div class="ic">▦</div><h3>حاسبة خطط السداد</h3><p>مقدم وأقساط وخطط متعددة، وإرسال العرض للعميل على واتساب أو PDF.</p></div>
+  <div class="card"><div class="ic">🔒</div><h3>حجز بقفل الوحدة</h3><p>أول ما الوحدة تتحجز بتتقفل، ومحدش يبيعها تاني.</p></div>
+  <div class="card"><div class="ic">▤</div><h3>الأقساط وكشف الحساب</h3><p>جدول الأقساط بيتعمل لوحده، والعميل يتابع حسابه.</p></div>
+  <div class="card"><div class="ic">◈</div><h3>العمولات والخزنة</h3><p>العمولات بتتحسب على السيستم، والخزنة والمدفوعات متنظمة.</p></div>
+  <div class="card"><div class="ic">▲</div><h3>فرق وتقارير وتارجت</h3><p>تابع كل فريق ومين وصل لتارجته، وتقرير إداري شامل في مكان واحد.</p></div>
+  <div class="card"><div class="ic">◎</div><h3>اسم الحملة مع كل بيعة</h3><p>اربط كل بيعة بحملتها الإعلانية.</p></div>
+  <div class="card"><div class="ic">☰</div><h3>سجل مراقبة</h3><p>أي تعديل بيتسجل باسم صاحبه ووقته.</p></div>
+  <div class="card"><div class="ic">▭</div><h3>على الموبايل</h3><p>شكل مخصوص للموبايل، وتقدر تثبته على الشاشة زي أي تطبيق.</p></div>
+ </div>
+</div></section>
+
+<section class="vids" id="videos"><div class="wrap">
+ <div class="sec-h"><h2>شوف السيستم شغال</h2><p>ثلاث فيديوهات قصيرة، كل واحد أقل من دقيقة.</p></div>
+ <div class="vgrid">
+  <div class="vitem"><div class="vframe"><video controls playsinline preload="metadata" poster="unit-journey.jpg" src="unit-journey.mp4"></video></div><span class="badge">28 ثانية</span><h3>رحلة الوحدة</h3><p>من السيلز للأوبريشن للمالية للتعاقد للأقساط، خطوة بخطوة.</p></div>
+  <div class="vitem"><div class="vframe"><video controls playsinline preload="metadata" poster="sales-day.jpg" src="sales-day.mp4"></video></div><span class="badge">35 ثانية</span><h3>يوم في حياة السيلز</h3><p>قبل وبعد السيستم: من الجري ورا الإجابات لشغل بيقفل بيع.</p></div>
+  <div class="vitem"><div class="vframe"><video controls playsinline preload="metadata" poster="manager-day.jpg" src="manager-day.mp4"></video></div><span class="badge">26 ثانية</span><h3>يوم في حياة المدير</h3><p>الشركة كلها في جيبه: مبيعات وفرق وعمولات وسجل تعديلات.</p></div>
+ </div>
+</div></section>
+
+<section id="compare"><div class="wrap">
+ <div class="sec-h"><h2>قبل وبعد Aqari ERP</h2><p>الفرق في يوم شغل عادي.</p></div>
+ <div class="cmp">
+  <div class="col b"><h3>قبل</h3><ul><li>١٠ ملفات إكسيل وتقارير آخر اليوم</li><li>اتصالات ورسايل عشان تعرف الوحدة متاحة ولا لأ</li><li>عمولات وخزنة في دفاتر</li><li>محدش عارف مين غيّر إيه</li></ul></div>
+  <div class="col a"><h3>بعد</h3><ul><li>كل الأرقام في مكان واحد وعلى الموبايل</li><li>حالة الوحدة لحظية، والحجز بيقفلها</li><li>العمولات والخزنة بالتفصيل</li><li>كل تعديل باسم صاحبه ووقته</li></ul></div>
+ </div>
+</div></section>
+
+<section id="contact" style="padding-top:20px"><div class="wrap">
+ <div class="final">
+  <h2>كلمنا، واحنا نوريك</h2>
+  <p>تواصل معانا وشوف Aqari ERP على شغل شركتك.</p>
+  <div class="cta" style="justify-content:center;margin:0">
+   <a class="btn fill" href="https://wa.me/201121148954" target="_blank" rel="noopener">واتساب</a>
+   <a class="btn line" href="tel:+201121148954"><span class="num">0112 114 8954</span></a>
+  </div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="brand" style="font-size:18px"><img src="favicon.svg" alt="" style="width:28px;height:28px">Aqari ERP</div><div>Smart Real Estate System</div></div></footer>
+</body>
+</html>
